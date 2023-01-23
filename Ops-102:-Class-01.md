@@ -1,0 +1,1 @@
+Here is where my reading notes go for Ops 102. Will learn Markdown later.
