@@ -13,4 +13,5 @@
 
 ### **References**
 Lloyd, J. (2022, November 10). _How to build a computer_. Wikihow. [wikiHow](https://www.wikihow.com/Build-a-Computer)
+>
 Sirois, S. (2018, December 18). _What is processor speed and why does it matter?_ HP. [HP](https://www.hp.com/us-en/shop/tech-takes/what-is-processor-speed)
