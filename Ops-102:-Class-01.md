@@ -1,6 +1,6 @@
 #### This topic matters in relation to what we are currently studying, because I should know exactly what needs to be inside of my computers hardware and what should not be there.
 ##### Things I would like to know more about:
-###### - I would like to know exactly where the tiny chips were placed inside of the computer's hardware and anywhere that a tiny chip like this could possibly be placed. I would like to know exactly what to look for and where when doing a quality assurance check of any of my servers in the future.
+- ###### I would like to know exactly where the tiny chips were placed inside of the computer's hardware and anywhere that a tiny chip like this could possibly be placed. I would like to know exactly what to look for and where when doing a quality assurance check of any of my servers in the future.
 
 1. How is a hardware hack different than a software hack?
 * "Hardware hacks are more difficult to pull off and potentially more devastating, promising the kind of long-term, stealth access that spy agencies are willing to invest millions of dollars and many years to get" (Robertson & Riley, 2018).
