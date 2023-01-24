@@ -14,4 +14,4 @@ What is the CMOS battery?
 * The CMOS battery is what allows the CMOS to be a Non-Volatile RAM (NVRAM) or CMOS RAM, because when the computer is turned off or unplugged it powers the CMOS chip. This allows the CMOS to retain stored data (BIOS settings) when the computer has no power. "The CMOS is a battery powered semiconductor chip (memory) inside computer that stores the information needed during the computer booting process" (Learn Computer Science).
 
 ### **References**
-Learn Computer Science. (n.d.). _BIOS and CMOS_. Wikihow. [LearnComputerScience.com](https://www.learncomputerscienceonline.com/bios/)
+Learn Computer Science. (n.d.). _BIOS and CMOS_. [LearnComputerScience.com](https://www.learncomputerscienceonline.com/bios/)
