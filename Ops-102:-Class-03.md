@@ -1,3 +1,7 @@
+#### This topic relates to what I am studying, because in this module we are finding out how the computer boots up. This includes how the computer knows what the settings are (date, time, system hardware settings, user preferences, and password for your computer) even after it has been removed from power.
+##### Things I want to know more about:
+- ###### What External Peripheral Devices are, how many there can be, and what do they do? What are Device Drivers? Does the CMOS Battery ever die, does it need to be replaced ever, under what circumstances will the CMOS Battery need to be replaced, and what exactly is the process for replacing the battery? Finally, I would like the instructors to walk me through the _entire_ boot up process step-by-step while explaining what each element in the process is doing.
+
 What is the BIOS?
 * "The BIOS (ROMBIOS) is a system utility software that is placed in a ROM chip (Read only) on the computer system motherboard as a firmware" (Learn Computer Science). BIOS is also called basic input output system, and loads the operating system into the main system memory RAM.
 Use analogies from your previous background to explain what happens during the booting process?
@@ -7,7 +11,7 @@ What is the “Power On Self Test”?
 What is the CMOS?
 * The CMOS (Complementary Metal Oxide Semiconductor) "is a small battery powered RAM memory which retains the user settings and data required during the booting process" (Learn Computer Science). "The CMOS is type of technology used to produce integrated circuits (IC Chips)" (Learn Computer Science). The CMOS chip stores critical data during the booting process. CMOS and BIOS work together during start-up. Additionally, the CMOS can be referred to as a Real-Time Clock (RTC).
 What is the CMOS battery?
-* 
+* The CMOS battery is what allows the CMOS to be a Non-Volatile RAM (NVRAM) or CMOS RAM, because when the computer is turned off or unplugged it powers the CMOS chip. This allows the CMOS to retain stored data (BIOS settings) when the computer has no power. "The CMOS is a battery powered semiconductor chip (memory) inside computer that stores the information needed during the computer booting process" (Learn Computer Science).
 
 ### **References**
 Learn Computer Science. (n.d.). _BIOS and CMOS_. Wikihow. [LearnComputerScience.com](https://www.learncomputerscienceonline.com/bios/)
