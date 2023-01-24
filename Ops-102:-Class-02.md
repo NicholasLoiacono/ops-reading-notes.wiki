@@ -1,4 +1,4 @@
-#### This topic is an absolute essential part of handling any computer hardware related tasks. Knowing how to set yourself up in having a proper computer for the tasks you will be performing in your cybersecurity work community is the first physical step to take when getting a job.
+#### This topic is an absolute essential part of handling any computer hardware related tasks. Knowing how to set yourself up in having a proper computer for the tasks you will be performing in your cybersecurity work is the first physical step to take when getting a job.
 ##### Things I want to know more about:
 - ###### I would like to know the limits of everything covered in today's lectures. Such as, the maximum amount of RAM, memory, cores, PCI(e) slots a motherboard can have, along with the limit to how much you can add to one motherboard, how many fans can be installed (and if it is based on your I/O shield), and if anything could be stacked (doubles or triples) that a computer may have.
 
