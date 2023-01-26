@@ -4,7 +4,7 @@
 - ###### 
 
 
-####**SSH Protocol**
+#### **SSH Protocol**
 
 1. What is the Secure Shell (SSH) Protocol?
 * 
@@ -21,7 +21,7 @@
 5. What is SFTP?
 * 
 
-####**What is RDP? And how to use it**
+#### **What is RDP? And how to use it**
 
 1. What is Windows Remote Desktop Connection?
 * 
