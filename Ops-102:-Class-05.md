@@ -19,4 +19,4 @@
 * A relative path is where you will end up based on your current working directory. An absolute path is a command that will happen regardless of where you are at in Terminal. For example, "no matter what your current working directory is, they’ll have the same effect" (Peppertop, n.d.).
 
 4. Explain what Linux is, using anything except English.
-* 
+* 01001100 01101001 01101110 01110101 01111000 00100000 01101001 01110011 00100000 01100001 01101110 00100000 01101111 01110000 01100101 01101110 00100000 01110011 01101111 01110101 01110010 01100011 01100101 00100000 01101111 01110000 01100101 01110010 01100001 01110100 01101001 01101110 01100111 00100000 01110011 01111001 01110011 01110100 01100101 01101101
