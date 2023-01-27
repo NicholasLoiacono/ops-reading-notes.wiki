@@ -1,7 +1,7 @@
-### This topic matters as it relates to what I am studying in this module, because 
+### This topic matters as it relates to what I am studying in this module, because I will be controlling my Lab computer over a remote desktop connection. Additionally, it is beneficial to know that it can be done using an RDP (without needing to be connected to the same network.
 
 ##### Things I want to know more about:
-- ###### 
+- ###### I would like to know more about how to utilize RDP without needing to be connected to the same home network. It would be beneficial to set this connection up on my grandmother's computer and have the ability to remotely take over her computer to fix any issues she is having rather than drive all the way to her house for a simple fix.
 
 
 #### **SSH Protocol**
