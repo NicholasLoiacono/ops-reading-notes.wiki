@@ -1,0 +1,3 @@
+### This topic matters as it relates to what I'm studying in this module because I will be taking a CompTIA certification test for A+ during this course at Code Fellows. Additionally, learning more about command prompt is always beneficial, since I will be using command prompt more and more in this course and in a job related environment.
+
+#### One of the articles explains what it is to use commands in command prompt 
