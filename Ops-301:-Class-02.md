@@ -21,3 +21,8 @@
 #### Ping is a tool used for testing network connectivity between two devices. It does not use a specific port as it is based on the Internet Control Message Protocol (ICMP), which is an Internet Layer protocol in the TCP/IP protocol suite. However, some firewalls may block ICMP packets, preventing the use of Ping.
 
 ##### Things I want to know more about consist of the port scanner and what to do when I get a response that I was not looking for.
+
+#### **References**
+Buckbee, M. (2020, November 23). _What is a Port Scanner and How Does it Work?_. Varonis. [Inside Out Security](https://www.varonis.com/blog/port-scanning-techniques)
+>
+_Common Ports – N10-008 CompTIA Network+ : 1.5_. Professor Messer. Retrieved March 13, 2023 from [Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
