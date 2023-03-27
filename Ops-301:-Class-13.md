@@ -11,8 +11,8 @@
 #### Things I want to know more about are if Active Directory be used to manage access to non-Windows resources, such as cloud-based applications?
 
 #### **References**
-_Active Directory_. Cyber. Retrieved March 27, 2023 from [DHCP Overview](https://www.professormesser.com/network-plus/n10-008/n10-008-video/dhcp-overview-n10-008/)
->
-_DHCP Overview – N10-008 CompTIA Network+ : 1.6_. Professor Messer. Retrieved March 27, 2023 from [DHCP Overview](https://www.professormesser.com/network-plus/n10-008/n10-008-video/dhcp-overview-n10-008/)
+_Active Directory_. Cyberark. Retrieved March 27, 2023 from [Cyberark Glossary](https://www.cyberark.com/what-is/active-directory/)
 >
 _Configuring DHCP – N10-008 CompTIA Network+ : 1.6_. Professor Messer. Retrieved March 27, 2023 from [Configuring DHCP](https://www.professormesser.com/network-plus/n10-008/n10-008-video/configuring-dhcp-n10-008/)
+>
+_DHCP Overview – N10-008 CompTIA Network+ : 1.6_. Professor Messer. Retrieved March 27, 2023 from [DHCP Overview](https://www.professormesser.com/network-plus/n10-008/n10-008-video/dhcp-overview-n10-008/)
