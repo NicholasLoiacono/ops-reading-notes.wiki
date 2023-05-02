@@ -5,7 +5,7 @@
 
 #### Under what circumstances would you choose a network-based IDS over a host-based IDS?
 
-*A network-based IDS (NIDS) is best suited for detecting threats that traverse the network, such as network-level attacks, malware propagation, and denial-of-service (DoS) attacks. It is an ideal choice for organizations that have large, complex networks with a lot of traffic. On the other hand, a host-based IDS (HIDS) is best suited for detecting threats that are specific to a particular system, such as malware infections, unauthorized access attempts, and changes to critical system files. It is an ideal choice for organizations that have a smaller number of critical systems to protect.
+* A network-based IDS (NIDS) is best suited for detecting threats that traverse the network, such as network-level attacks, malware propagation, and denial-of-service (DoS) attacks. It is an ideal choice for organizations that have large, complex networks with a lot of traffic. On the other hand, a host-based IDS (HIDS) is best suited for detecting threats that are specific to a particular system, such as malware infections, unauthorized access attempts, and changes to critical system files. It is an ideal choice for organizations that have a smaller number of critical systems to protect.
 
 #### Name 3 major drawbacks of a NIDS?
 
